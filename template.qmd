@@ -1,0 +1,124 @@
+---
+cv-name: "Ada Linwood"
+cv-role: "Professor of Statistics, University of Northbridge"
+cv-contacts:
+  - "Department of Mathematics and Statistics"
+  - "University of Northbridge"
+  - "12 Heron Lane, Northbridge"
+  - "[ada.linwood\\@example.org](mailto:ada.linwood@example.org)"
+  - "[example.org/linwood](https://example.org/linwood)"
+date: today
+date-format: "D MMMM YYYY"
+lang: en
+cv-bib: publications.bib
+cv-version: full        # full | short
+cv-timeline-from: 2004  # first year of the timelines
+format: tufte-cv-typst
+---
+
+<!-- Everything about Ada Linwood is invented: replace the files in data/ and
+     publications.bib with your own. -->
+
+# Positions
+
+::: {.timeline file="data/positions.yaml" adjacent="true"}
+:::
+
+::: {.entries file="data/positions.yaml"}
+:::
+
+# Education
+
+::: {.entries file="data/education.yaml"}
+:::
+
+# Research
+
+::: {.publications-by-year type="article"}
+Journal articles per year
+:::
+
+My research is about robust statistics and the analysis of count data, with applications to ecology and to the social sciences. I also work on data visualization: how people read charts, and how charts can show uncertainty without hiding the data.
+
+::: {.only-full}
+## Grants
+
+::: {.entries file="data/grants.yaml" compact="true"}
+:::
+:::
+
+# Publications
+
+## Books
+
+::: {.publications type="book"}
+:::
+
+::: {.only-short}
+## Journal articles since 2021
+:::
+
+::: {.only-full}
+## Journal articles
+:::
+
+::: {.publications type="article" short-since="2021"}
+:::
+
+::: {.only-full}
+## Book chapters
+
+::: {.publications type="incollection"}
+:::
+
+## Conference proceedings
+
+::: {.publications type="inproceedings"}
+:::
+:::
+
+::: {.only-short}
+# Invited talks
+
+::: {.entries file="data/talks.yaml" filter="invited" compact="true"}
+:::
+:::
+
+::: {.only-full}
+# Talks
+
+## Conferences
+
+::: {.entries file="data/talks.yaml" group="conferences" compact="true"}
+:::
+
+## Seminars
+
+::: {.entries file="data/talks.yaml" group="seminars" compact="true"}
+:::
+:::
+
+# Teaching
+
+::: {.timeline file="data/teaching.yaml"}
+:::
+
+::: {.entries file="data/teaching.yaml" compact="true"}
+:::
+
+# Service
+
+::: {.timeline file="data/service.yaml"}
+:::
+
+::: {.only-full}
+## Current
+
+::: {.entries file="data/service.yaml" group="current"}
+:::
+
+## Past
+
+::: {.entries file="data/service.yaml" group="past"}
+:::
+:::

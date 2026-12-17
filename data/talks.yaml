@@ -1,0 +1,7 @@
+# invited: true    selected with  filter="invited"
+entries:
+- {group: conferences, when: "2026", what: "Counting what hides: forty years of shorebird surveys", with: "International Meeting on Environmental Statistics, Port Alder", note: "9 June. **Keynote lecture**", invited: true}
+- {group: conferences, when: "2025", what: "Median smoothers for noisy counts", with: "with T. Okonjo-Reyes. Westmarch Statistical Conference, Northbridge", note: "18 September"}
+- {group: conferences, when: "2023", what: "Who reads the axis? An experiment on timelines", with: "with I. Solberg. Symposium on Data Visualization, Lakemoor", note: "4 May"}
+- {group: seminars, when: "2024", what: "Teaching robust statistics with real mistakes", with: "Department of Statistics", where: "Eastvale Institute of Technology", note: "21 February", invited: true}
+- {group: seminars, when: "2022", what: "A gentle tour of breakdown points", with: "Summer School in Statistics", where: "Lakemoor University", note: "11–15 July", invited: true}

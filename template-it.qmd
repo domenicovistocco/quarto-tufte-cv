@@ -1,0 +1,125 @@
+---
+cv-name: "Ada Linwood"
+cv-role: "Professoressa ordinaria di Statistica, Università di Northbridge"
+cv-contacts:
+  - "Dipartimento di Matematica e Statistica"
+  - "Università di Northbridge"
+  - "12 Heron Lane, Northbridge"
+  - "[ada.linwood\\@example.org](mailto:ada.linwood@example.org)"
+  - "[example.org/linwood](https://example.org/linwood)"
+date: today
+date-format: "D MMMM YYYY"
+lang: it
+cv-bib: publications.bib
+cv-translations: translations/it.yaml
+cv-version: full        # full | short
+cv-timeline-from: 2004  # first year of the timelines
+format: tufte-cv-typst
+---
+
+<!-- Everything about Ada Linwood is invented: replace the files in data/ and
+     publications.bib with your own. -->
+
+# Posizione
+
+::: {.timeline file="data/positions.yaml" adjacent="true"}
+:::
+
+::: {.entries file="data/positions.yaml"}
+:::
+
+# Formazione
+
+::: {.entries file="data/education.yaml"}
+:::
+
+# Ricerca
+
+::: {.publications-by-year type="article"}
+Articoli su rivista per anno
+:::
+
+Mi occupo di statistica robusta e di analisi dei dati di conteggio, con applicazioni all'ecologia e alle scienze sociali. Lavoro anche sulla visualizzazione dei dati: come si leggono i grafici e come un grafico può mostrare l'incertezza senza nascondere i dati.
+
+::: {.only-full}
+## Progetti
+
+::: {.entries file="data/grants.yaml" compact="true"}
+:::
+:::
+
+# Pubblicazioni
+
+## Libri
+
+::: {.publications type="book"}
+:::
+
+::: {.only-short}
+## Articoli dal 2021
+:::
+
+::: {.only-full}
+## Articoli su rivista
+:::
+
+::: {.publications type="article" short-since="2021"}
+:::
+
+::: {.only-full}
+## Capitoli di libro
+
+::: {.publications type="incollection"}
+:::
+
+## Atti di convegno
+
+::: {.publications type="inproceedings"}
+:::
+:::
+
+::: {.only-short}
+# Interventi su invito
+
+::: {.entries file="data/talks.yaml" filter="invited" compact="true"}
+:::
+:::
+
+::: {.only-full}
+# Interventi
+
+## Convegni
+
+::: {.entries file="data/talks.yaml" group="conferences" compact="true"}
+:::
+
+## Seminari
+
+::: {.entries file="data/talks.yaml" group="seminars" compact="true"}
+:::
+:::
+
+# Didattica
+
+::: {.timeline file="data/teaching.yaml"}
+:::
+
+::: {.entries file="data/teaching.yaml" compact="true"}
+:::
+
+# Attività istituzionali
+
+::: {.timeline file="data/service.yaml"}
+:::
+
+::: {.only-full}
+## In corso
+
+::: {.entries file="data/service.yaml" group="current"}
+:::
+
+## Precedenti
+
+::: {.entries file="data/service.yaml" group="past"}
+:::
+:::

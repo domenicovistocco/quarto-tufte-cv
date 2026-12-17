@@ -1,0 +1,9 @@
+entries:
+- when: "2005"
+  what: "PhD in Statistics"
+  where: "Lakemoor University"
+  note: "*Robust inference for counts of elusive species*. Supervisor: H. Vance"
+- when: "2001"
+  what: "MSc in Statistics, with distinction"
+  where: "University of Northbridge"
+  note: "*Smoothing short time series*"

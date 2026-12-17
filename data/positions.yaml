@@ -1,0 +1,36 @@
+# when, what, with, where, note: the fields of an entry. Only "what" is required.
+# short: false     the entry appears in the full CV only
+# label, sublabel  the entry is drawn in the timeline (text above and below the line)
+# start, end       "2022" or "2022-02", when the dates in "when" are not enough
+entries:
+- when: "2021–"
+  what: "Professor of Statistics"
+  with: "Department of Mathematics and Statistics"
+  where: "University of Northbridge"
+  label: "Professor"
+  sublabel: "Northbridge"
+- when: "2014–2021"
+  what: "Associate Professor of Statistics"
+  with: "Department of Mathematics and Statistics"
+  where: "University of Northbridge"
+  label: "Associate Professor"
+  sublabel: "Northbridge"
+- when: "2008–2014"
+  what: "Assistant Professor of Statistics"
+  with: "School of Social Sciences"
+  where: "Lakemoor University"
+  label: "Assistant Professor"
+  sublabel: "Lakemoor"
+- when: "2016–2019"
+  what: "Scientific consultant"
+  where: "Tern & Plover Analytics"
+  label: "Consultant"
+  sublabel: "Tern & Plover"
+  short: false
+- when: "2005–2008"
+  what: "Postdoctoral researcher"
+  with: "Institute for Environmental Data"
+  where: "Port Alder"
+  label: "Postdoc"
+  sublabel: "Port Alder"
+  short: false

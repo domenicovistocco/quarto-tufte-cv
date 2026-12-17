@@ -1,0 +1,6 @@
+# group            selected with  group="current"
+entries:
+- {group: current, when: "2023–", what: "Head of the MSc programme in Statistics", where: "University of Northbridge", note: "Since September", label: "Head of MSc programme", start: "2023-09"}
+- {group: current, when: "2020–", what: "Associate Editor", with: "*Journal of Imaginary Statistics*", label: "Associate Editor", sublabel: "J. Imaginary Statistics"}
+- {group: past, when: "2017–2021", what: "Member of the Library Committee", where: "University of Northbridge", label: "Library Committee", sublabel: "Northbridge"}
+- {group: past, when: "2012–2016", what: "Treasurer", where: "Westmarch Statistical Society", label: "Treasurer", sublabel: "Westmarch Stat. Society"}
